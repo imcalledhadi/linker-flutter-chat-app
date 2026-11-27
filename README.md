@@ -11,11 +11,11 @@ A cross-platform real-time mobile chat application built with **Flutter**, **Dar
 - **Registered Users Directory:** Home screen lists registered users for one-tap conversation initiation (`HomePage.dart`).
 - **Modular Architecture:** Clean separation of pages (`Pages/`), reusable UI widgets (`components/chat_bubble.dart`, `my_button.dart`, `my_text_field.dart`), data models (`model/message.dart`), and backend services (`services/`).
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Exact Versions
 
-- **Frontend:** Flutter, Dart
-- **Backend & Auth:** Firebase Authentication, Cloud Firestore
-- **Tooling:** Android Studio / VS Code, Firebase CLI
+- **Dart SDK:** `>=3.5.2 <4.0.0` (Flutter)
+- **App Version:** `1.0.0+1`
+- **Dependencies:** `firebase_core ^1.24.0`, `firebase_auth ^3.11.2`, `cloud_firestore ^3.1.16`, `cupertino_icons ^1.0.8`, `flutter_lints ^4.0.0`
 
 ## 📂 Project Structure
 
