@@ -1,4 +1,4 @@
-# Linker — Where Distance Vanish 💬
+# Linker - Where Distance Vanish 💬
 
 A cross-platform real-time mobile chat application built with **Flutter**, **Dart**, and **Firebase** (Authentication & Cloud Firestore), developed as a Software Engineering Concepts (SEC) semester project at **COMSATS University Islamabad**.
 
@@ -58,5 +58,5 @@ docs/
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
